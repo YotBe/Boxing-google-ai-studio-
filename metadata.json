@@ -1,0 +1,6 @@
+{
+  "name": "AI Martial Arts Coach",
+  "description": "Your virtual sensei for shadowboxing, offering real-time AI analysis of guard height, core rotation, and multi-punch combination fluidity with detailed biomechanical critiques and customized drills.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

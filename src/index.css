@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-serif: "Lora", "Georgia", serif;
+  
+  --color-brand-volt: #fde047; /* Yellow-400 */
+  --color-brand-orange: #ef4444; /* Alert Red */
+  --color-brand-cyan: #38bdf8; /* Medical Sky-Blue */
+  --color-synth-bg: #09090b; /* Zinc-950 */
+  --color-synth-card: #181c24; /* Slate-Zinc hybrid tech card bg */
+  --color-synth-card-light: #27272a; /* Zinc-800 */
+  --color-synth-border: #27272a; /* Zinc-800 */
+}
+
+/* Custom glow effects and grid scanlines */
+.scanlines {
+  background: linear-gradient(
+    rgba(9, 9, 11, 0) 50%, 
+    rgba(0, 0, 0, 0.35) 50%
+  );
+  background-size: 100% 4px;
+}
+
+.glow-volt {
+  box-shadow: 0 0 20px rgba(253, 224, 71, 0.05);
+}
+
+.glow-volt-focus {
+  box-shadow: 0 0 30px rgba(253, 224, 71, 0.15);
+}
+
+.text-shadow-glow {
+  text-shadow: 0 0 10px rgba(253, 224, 71, 0.4);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #fde047;
+}
+
